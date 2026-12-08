@@ -29,7 +29,6 @@ steps = 0
 
 pw_end = pw_start + pw_length
 
-print("pw pos:", pw_start)
 steps_for_full_pw = int(math.ceil(steps_for_length(pw_end)))
 steps_for_pw_start = int(math.ceil(steps_for_length(pw_start)))
 

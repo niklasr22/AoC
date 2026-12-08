@@ -25,6 +25,5 @@ steps = 0
 while not is_long_enough(string):
     string = step(string, steps)
     steps += 1
-    print(string, steps)
 
 print(extract(string))
